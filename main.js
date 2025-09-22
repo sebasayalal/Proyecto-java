@@ -50,7 +50,7 @@ function eliminar(){
 alert("Cita Cancelada")
 }
 
-let menu = parseInt(prompt("ingrese una opcion:\n 1- Servicio \n 2- Agendar \n 3- Eliminar \n 4- salir"))
+let menu = parseInt(prompt("ingrese una opcion:\n 1- Servicio \n 2- Agendar \n 3- Cancelar cita \n 4- salir"))
 
 while (menu !== 4) {
 
@@ -76,3 +76,5 @@ while (menu !== 4) {
      menu = parseInt(prompt("ingrese una opcion:\n 1- Servicio \n 2- Agendar \n 3- Cancelar cita \n 4- salir"))
 
 }
+ 
+alert("Gracias, Vuelve pronto")
